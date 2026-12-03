@@ -22,7 +22,7 @@ organizational efficiency and growth.
 
 ### 🚀 Latest Projects:
 
-- **[templr](https://github.com/SebastianUrdaneguiBisalaya/templr)** - Templr is a self-hostable email template editor built on React Email. People who do not write code design emails in a minimalist visual editor; developers fetch the result as HTML, or render it with their own data through a REST API and the official SDKs.
+- **[templr](https://github.com/SebastianUrdaneguiBisalaya/templr)** - A self-hostable email template editor built on React Email. People who do not write code design emails in a minimalist visual editor; developers fetch the result as HTML, or render it with their own data through a REST API and the official SDKs.
 
 - **[paperly](https://github.com/SebastianUrdaneguiBisalaya/paperly)** - A research workspace that grows with your documents and proves every answer.
 
