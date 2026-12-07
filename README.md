@@ -22,6 +22,8 @@ organizational efficiency and growth.
 
 ### 🚀 Latest Projects:
 
+- **[kibo](https://github.com/SebastianUrdaneguiBisalaya/kibo)** - Compress, convert, edit and protect your images and PDFs without uploading them anywhere.
+
 - **[paperly](https://github.com/SebastianUrdaneguiBisalaya/paperly)** - A research workspace that grows with your documents and proves every answer.
 
 - **[useblocknotes](https://github.com/SebastianUrdaneguiBisalaya/useblocknotes)** - An open-source (MIT) Notion-style block editor built on Tiptap core, with AI responses streamed live into the editor.
