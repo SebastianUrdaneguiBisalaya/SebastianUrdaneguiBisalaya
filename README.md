@@ -22,6 +22,8 @@ organizational efficiency and growth.
 
 ### 🚀 Latest Projects:
 
+- **[dbee](https://github.com/SebastianUrdaneguiBisalaya/dbee)** - A minimal, fast, local-first desktop client for PostgreSQL, SQLite and Redis.
+
 - **[kibo](https://github.com/SebastianUrdaneguiBisalaya/kibo)** - Compress, convert, edit and protect your images and PDFs without uploading them anywhere.
 
 - **[paperly](https://github.com/SebastianUrdaneguiBisalaya/paperly)** - A research workspace that grows with your documents and proves every answer.
