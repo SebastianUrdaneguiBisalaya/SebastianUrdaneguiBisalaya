@@ -22,6 +22,8 @@ organizational efficiency and growth.
 
 ### 🚀 Latest Projects:
 
+- **[notium](https://github.com/SebastianUrdaneguiBisalaya/notium)** - A local-first Markdown notes app with full revision history, internal links, and portable exports.
+
 - **[kira](https://github.com/SebastianUrdaneguiBisalaya/kira)** - A minimal, local-first desktop ADE (agentic development environment) for macOS, Windows and Linux.
 
 - **[dbee](https://github.com/SebastianUrdaneguiBisalaya/dbee)** - A minimal, fast, local-first desktop client for PostgreSQL, SQLite and Redis.
