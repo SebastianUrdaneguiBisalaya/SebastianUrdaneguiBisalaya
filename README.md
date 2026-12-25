@@ -22,6 +22,8 @@ organizational efficiency and growth.
 
 ### 🚀 Latest Projects:
 
+- **[rulix](https://github.com/SebastianUrdaneguiBisalaya/rulix)** - A project-agnostic rules engine for TypeScript. Keep business decisions as data, and evaluate them anywhere JavaScript runs.
+
 - **[notium](https://github.com/SebastianUrdaneguiBisalaya/notium)** - A local-first Markdown notes app with full revision history, internal links, and portable exports.
 
 - **[kira](https://github.com/SebastianUrdaneguiBisalaya/kira)** - A minimal, local-first desktop ADE (agentic development environment) for macOS, Windows and Linux.
